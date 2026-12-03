@@ -1,11 +1,11 @@
 Name:		tpad
 Summary:	Notepad clone written in Tcl/Tk
 Version:	1.3
-Release:	%{mkrel 6}
+Release:	%{mkrel 7}
 Source0:	http://monitor.deis.unical.it/ant/tpad/%{name}-%{version}.tar.gz
 Patch0:		tpad-1.3.patch
 Patch1:		tpad-1.3-use-general-wish.patch
-URL:		https://tclpad.sourceforge.net
+URL:		https://tclpad.sourceforge.net/
 Group:		Editors
 BuildRoot:	%{_tmppath}/%{name}-%{version}-%{release}-buildroot
 License:	GPLv2+
