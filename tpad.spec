@@ -25,8 +25,8 @@ The executable `tpad' is a wish(1) shell script.
 
 %prep  
 %setup -q -c %{name}-%{version}
-%patch0 -p1 -b .ant
-%patch1 -p0 -b .wish
+%patch 0 -p1 -b .ant
+%patch 1 -p0 -b .wish
 
 %install
 rm -rf %{buildroot}
